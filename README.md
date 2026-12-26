@@ -2,9 +2,7 @@
 
 This light theme pairs the Dayfox palette with four Pristine wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Headland, Lakeshore, Vineyard, Foxfire](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Headland, Lakeshore, Vineyard, Foxfire](screenshots/gallery.webp)
 
 ## Install
 
